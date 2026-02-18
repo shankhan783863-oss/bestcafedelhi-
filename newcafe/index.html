@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Best Cafes in Delhi</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header with Menu Button -->
+  <header class="site-header">
+    <div class="logo" aria-hidden="true">
+          <!-- inline logo image (fallback DS text kept) -->
+          <img src="images/falcon.svg" alt="Dynamic Store logo" class="logo-img" />
+          <span class="logo-fallback">DS</span>
+        </div>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+      <span class="hamburger"><i class="fa-solid fa-bars"></i></span>
+    </button>
+    <div class="title-wrap">
+      <h1>☕ Best Cafes in Delhi</h1>
+      <p class="subtitle">Discover the top 10 cafes in Delhi with ratings, photos & directions</p>
+    </div>
+  </header>
+
+  <!-- Slide-in Menu Panel -->
+  <aside id="menu-panel" class="menu-panel" aria-hidden="true">
+    <div class="menu-head">
+      <h3>Cafe Finder</h3>
+      <button id="menu-close" class="menu-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="menu-body">
+      <label for="search-input" class="field-label">Search cafes</label>
+      <input id="search-input" class="input" type="search" placeholder="Search by name, tag or description" />
+
+      <label for="sort-select" class="field-label">Sort by</label>
+      <select id="sort-select" class="input">
+        <option value="default">Recommended</option>
+        <option value="rating-desc">Rating: High → Low</option>
+        <option value="rating-asc">Rating: Low → High</option>
+        <option value="name-asc">Name: A → Z</option>
+        <option value="name-desc">Name: Z → A</option>
+      </select>
+
+      <label class="field-label">Minimum rating</label>
+      <div class="rating-filter">
+        <button data-min="0" class="rating-chip active">All</button>
+        <button data-min="4.0" class="rating-chip">4.0+</button>
+        <button data-min="4.5" class="rating-chip">4.5+</button>
+      </div>
+
+      <div class="menu-footer">
+        <small>Tip: Click <strong>Get Directions</strong> to open Google Maps. Use <strong>View Details</strong> for more info, share or save a cafe.</small>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Cafe List -->
+  <main id="cafe-list" class="cafe-list" aria-live="polite">
+    <!-- Cards injected by script -->
+  </main>
+
+  <!-- Modal for Cafe Details -->
+  <div id="cafe-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-content" role="document">
+      <button id="close-modal" class="close" aria-label="Close details">&times;</button>
+
+      <div class="modal-body">
+        <img id="modal-img" src="" alt="" />
+        <div class="modal-info">
+          <div class="modal-top">
+            <h2 id="modal-title"></h2>
+            <div class="modal-actions-top">
+              <button id="modal-save" class="icon-btn" aria-pressed="false" title="Save cafe"><i class="fa-regular fa-heart"></i></button>
+              <button id="modal-share" class="icon-btn" title="Share cafe"><i class="fa-solid fa-share-nodes"></i></button>
+            </div>
+          </div>
+
+          <p id="modal-rating" class="rating"></p>
+          <p id="modal-short" class="short"></p>
+          <p id="modal-desc" class="long"></p>
+
+          <div class="info-row">
+            <p id="modal-address" class="address"></p>
+            <p id="modal-hours" class="hours"></p>
+          </div>
+
+          <div class="modal-cta">
+            <a id="modal-map" class="btn btn-primary" href="#" target="_blank" rel="noopener">📍 Get Directions</a>
+            <button id="close-btn" class="btn btn-secondary">Close</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Best Cafes in Delhi. All rights reserved.</p>
+    <div class="social-links">
+      <a href="https://www.instagram.com" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com" target="_blank" rel="noopener"><i class="fab fa-facebook"></i></a>
+      <a href="https://twitter.com" target="_blank" rel="noopener"><i class="fab fa-twitter"></i></a>
+      <a href="https://www.youtube.com" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+      <a href="https://wa.me/911234567890" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
